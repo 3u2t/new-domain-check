@@ -1,3 +1,5 @@
+Streaming Portal Check for educational purposes
+
 # 🔍 Automated Domain Monitor
 
 An easy-to-use, automated domain monitoring tool using GitHub Actions. This repository tracks domains that frequently change, keeping you informed about the latest updates.
