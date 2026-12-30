@@ -1,4 +1,4 @@
-# Streaming Portal Check for educational purposes #
+# Streaming Portal Check for educational purposes only #
 
 # 🔍 Automated Domain Monitor
 
