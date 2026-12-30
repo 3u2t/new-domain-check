@@ -39,7 +39,7 @@ jobs:
                 fi
 
                 # Follow redirects to get the final URL
-                FINAL_URL=$(curl -sLI -o /dev/null -w '%{url_effective}' "$CURRENT_DOMAIN_URL")
+                FINAL_URL=$(curl -sLI --max-time 20 --connect-timeout 8 -o /dev/null -w '%{url_effective}' "$CURRENT_DOMAIN_URL" || true)
 
                 # Clean URLs for comparison (remove protocol and trailing slashes)
                 CURRENT_DOMAIN_CLEAN=$(echo "$CURRENT_DOMAIN_URL" | sed -e 's|^https\?://||' -e 's:/*$::')
